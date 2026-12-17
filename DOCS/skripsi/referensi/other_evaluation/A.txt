@@ -1,0 +1,22 @@
+1. Bab I â€“ Pendahuluan
+- Ringkas penjelasan pada latar belakang. Penjelasan mengenai algoritma dapat dipindahkan ke Bab II atau Bab III, sedangkan perbandingan dengan penelitian terdahulu dapat ditempatkan pada Bab II.
+- Sederhanakan redaksi rumusan masalah (Research Questions) agar lebih jelas, terarah, dan mudah dipahami.
+- Perkuat justifikasi pemilihan Kabupaten Wajo sebagai wilayah penelitian. Jelaskan alasan pemilihan Wajo dibandingkan dengan wilayah rawan banjir lainnya, seperti Jakarta, dengan mempertimbangkan kondisi geografis, topografi, ketinggian wilayah, dan karakteristik banjir.
+- Jelaskan perbedaan antara prediksi banjir, deteksi banjir, dan early warning system, serta posisi penelitian terhadap ketiga konsep tersebut.
+- Perjelas ruang lingkup prediksi, khususnya apakah penelitian memprediksi kejadian banjir, luas genangan, atau distribusi spasial genangan.
+2. Bab II â€“ Landasan Teori
+- Jelaskan pengertian, karakteristik, dan fungsi satelit Sentinel dalam penelitian.
+- Jelaskan perbedaan antara data citra satelit Sentinel dan informasi geospasial yang tersedia melalui Google Earth atau Google Maps.
+- Jelaskan dasar pemilihan arsitektur model, termasuk riwayat pengembangan dan relevansinya terhadap penelitian prediksi banjir.
+- Jelaskan konsep persistence model serta alasan penggunaannya dalam penelitian.
+3. Bab III â€“ Metodologi Penelitian
+- Jelaskan karakteristik dan peran masing-masing sumber data terhadap proses pemodelan.
+- Jelaskan mekanisme prediksi luas dan distribusi genangan banjir.
+- Perjelas apakah setiap model melalui proses hyperparameter tuning, termasuk metode dan parameter yang digunakan.
+- Jelaskan dasar penentuan horizon prediksi 24 jam dan 72 jam.
+- Jelaskan definisi dan mekanisme penentuan kategori:
+  - Full.
+  - Terpotong Banyak.
+  - Terpotong Sedikit.
+- Jelaskan perbedaan konfigurasi dense layer pada kedua arsitektur model beserta dasar pertimbangannya.
+- Perjelas definisi prediksi satu langkah (one-step prediction), termasuk satuan

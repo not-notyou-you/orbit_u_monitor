@@ -1,0 +1,12 @@
+Hasil revisi ditandai pada laporan, diberi label/highlight, dan buat tabel apa poin revisinya, hasil revisi, dan halaman di mana.
+Periksa lagi antara laporan skripsi dan pro-step, terutama bagian awal persiapan data (selain pemodelan) agar tidak tumpang tindih.
+
+1.	Rumusan masalah disesuaikan pembahasan, lebih fokus pengembangan model, bukan rancangan 
+2.	Recheck tiap gambar, pastikan gambar jangan blur, misalnya Gambar 3. 3 Alur Penelitian perjelas blur?
+3.	Alur penelitian: Penjelasan narasi Gambar 3.3 harus tuntas sampai akhir lap skripsi dengan metodologi ilmiah
+4.	Tambahkan gambar diagram SLR Prisma, dan temukan gaps analisis sebagai pengembangan model 
+5.	Gambarkan usulan pengembangan model sebagai kontribusi
+6.	Semua list referensi dicitasi termasuk 2 artikel UMN, dengan no DOI & 5 tahun
+7.	Hal 33: SLR table 2.1 SLR cukup dibahas bab2 
+8.	Hasil penelitian bila belum dilakukan pengujian pihak ketiga, dijadikan keterbatasan
+9.	Narasi kesimpulan dibuat lebih ringkas menjawab rumusan masalah

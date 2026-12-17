@@ -48,7 +48,7 @@ jatuh ke `DB_*` dari `.env` (butuh hak `CREATE DATABASE` dan ekstensi PostGIS te
 di HDD D:. Karena itu pakai klaster PostgreSQL khusus benchmark di disk yang sama dengan MySQL (port 5433), lalu
 set `BENCH_PG_PORT=5433` dan `BENCH_REQUIRE_SAME_DISK=1`. `run.py` mencatat data directory, disk fisik, dan jenis
 media (SSD/HDD) tiap DBMS di `environment.json` (`storage_equal`) dan menolak berjalan bila disknya berbeda.
-Perintah lengkap: `DOCS/PERBANDINGAN_DBMS.md` §7. Koneksi MySQL:
+Perintah lengkap: `DOCS/sistem/PERBANDINGAN_DBMS.md` §7. Koneksi MySQL:
 
 ```bash
 pip install pymysql
@@ -70,4 +70,4 @@ bukan diisi angka perkiraan.
 
 Skor terbobot akhir (tujuh kriteria: keamanan per peran & audit 25%, spasial 20%, analitik & skala 15%,
 tulis/ETL 10%, konkurensi baca 10%, integritas relasional & rekursif 10%, biaya & ekosistem 10%) dan
-rekomendasinya ada di `DOCS/PERBANDINGAN_DBMS.md` §3.8–§4 (PostgreSQL 4,90, MySQL 3,05; uji ulang 6 Nov 2026 dengan disk setara).
+rekomendasinya ada di `DOCS/sistem/PERBANDINGAN_DBMS.md` §3.8–§4 (PostgreSQL 4,90, MySQL 3,05; uji ulang 6 Nov 2026 dengan disk setara).

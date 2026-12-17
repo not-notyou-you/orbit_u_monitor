@@ -15,9 +15,9 @@ Entri tanpa DOI dicari DOI-nya lewat judul (OpenAlex, lalu Crossref).
 
 Pemakaian:
   python -m pip install requests
-  python unduh_pdf.py "referensi_bab1,2,3.ris" --email anda@kampus.ac.id
-  python unduh_pdf.py "referensi_bab1,2,3.ris" --email ... --hanya 3,7,12 -v
-  python unduh_pdf.py "referensi_bab1,2,3.ris" --email ... --browser   (perlu playwright)
+  python unduh_pdf.py referensi_skripsi.ris --email anda@kampus.ac.id
+  python unduh_pdf.py referensi_skripsi.ris --email ... --hanya 3,7,12 -v
+  python unduh_pdf.py referensi_skripsi.ris --email ... --browser   (perlu playwright)
 
 Keluaran (default di folder pdf/ di samping file RIS):
   *.pdf         PDF yang berhasil

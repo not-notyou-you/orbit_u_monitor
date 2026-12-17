@@ -220,7 +220,7 @@ class ProcessingPlan:
 
     def fusion_eligible(self, fusion_strategy: str | None) -> bool:
         """Fusi jalan hanya kalau >1 sumber dikonfigurasi DAN ada strategi
-        (DOCS/PIPELINE.md, "Fusion Stage")."""
+        (DOCS/sistem/PIPELINE.md, "Fusion Stage")."""
         return self.source_count > 1 and bool(fusion_strategy)
 
     def summary(self) -> dict[str, list[str]]:

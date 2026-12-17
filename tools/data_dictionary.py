@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_OUT = ROOT / "DOCS" / "generated"
+DEFAULT_OUT = ROOT / "DOCS" / "sistem" / "generated"
 
 _NOT_EXTENSION = """NOT EXISTS (SELECT 1 FROM pg_depend dep
                         WHERE dep.classid = 'pg_class'::regclass

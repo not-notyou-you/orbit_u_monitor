@@ -59,7 +59,7 @@ async def create_dataset(
     etl: DatabaseClient = Depends(get_etl_db),
     principal: Principal = Depends(current_principal),
 ) -> DatasetCreateResponse:
-    """Buat dataset dari konfigurasi per-satelit (DOCS/INTERFACE.md "Create Dataset")."""
+    """Buat dataset dari konfigurasi per-satelit (DOCS/sistem/INTERFACE.md "Create Dataset")."""
     try:
         result = _mgr(db, etl).create_dataset(
             created_by=principal.user_id,

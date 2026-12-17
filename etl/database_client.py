@@ -706,7 +706,7 @@ class DatasetSourceConfig(Base):
 
     @property
     def api_key(self) -> str:
-        """Nama sumber dalam ejaan API ("sentinel1"), lihat DOCS/INTERFACE.md."""
+        """Nama sumber dalam ejaan API ("sentinel1"), lihat DOCS/sistem/INTERFACE.md."""
         return SOURCE_NAME_TO_API_KEY.get(self.source_name, self.source_name.lower())
 
     def has_level(self, level: str) -> bool:
@@ -1160,7 +1160,7 @@ class DatabaseClient:
 
     def get_last_dataset_config(self, created_by: int | None = None) -> dict:
         """Konfigurasi dataset terakhir yang dibuat, untuk tombol "Pakai Config
-        Sebelumnya" (DOCS/DECISIONS.md D13, DOCS/INTERFACE.md GET
+        Sebelumnya" (DOCS/DECISIONS.md D13, DOCS/sistem/INTERFACE.md GET
         /api/datasets/last-config).
         """
         with self.session() as sess:

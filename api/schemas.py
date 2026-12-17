@@ -204,7 +204,7 @@ MAX_DATASET_DAYS = 366
 
 
 class CreateDatasetRequest(BaseModel):
-    """Payload POST /api/datasets (DOCS/INTERFACE.md, "Create Dataset")."""
+    """Payload POST /api/datasets (DOCS/sistem/INTERFACE.md, "Create Dataset")."""
     region_id: int | None = None
     location: str | None = None
     date_start: date

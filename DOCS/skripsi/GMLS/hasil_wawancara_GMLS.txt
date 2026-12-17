@@ -1,0 +1,259 @@
+NOTULEN WAWANCARA GMLS (Gugus Mitigasi Lebak Selatan)
+=====================================================
+
+Tanggal & tempat : 16 Oktober 2026, daring melalui Zoom Meeting
+Narasumber       : Anis Faisal Reza ("Abah Lala"), Ketua dan pendiri GMLS
+Bentuk           : diskusi singkat, tanpa rekaman. Disusun dari dua catatan:
+                   catatan pewawancara (Lampiran 1 di bawah) dan catatan rekan
+                   (Lampiran 2 di bawah), lalu dikonfirmasi
+                   pewawancara.
+
+Profil singkat GMLS (dari profil resmi, lampiran profil.jpeg)
+- Komunitas masyarakat lokal, berdomisili di Desa Panggarangan, Kecamatan
+  Panggarangan, Kabupaten Lebak, bergerak di bidang mitigasi bencana.
+- Wilayah Lebak Selatan multi-bahaya: banjir, pergerakan tanah, longsor,
+  gempa, dan tsunami; perhatian utama pada potensi gempa-tsunami di selatan Jawa.
+- GMLS resmi berdiri 13 Oktober 2020; Abah Lala memulai kegiatannya sejak 2015.
+- Inisiasi GMLS dipromosikan oleh U-Inspire Indonesia.
+- 5 November 2020 (World Tsunami Awareness Day): Desa Panggarangan dicanangkan
+  sebagai salah satu dari 7 desa di Indonesia yang diusulkan mendapat
+  pengakuan Tsunami Ready dari IOC-UNESCO.
+
+
+A. PROFIL DAN KERJA SAMA
+------------------------
+
+P: Sejak kapan terlibat di GMLS, dan apa tantangan kerjanya?
+J: Abah Lala memulai kegiatan mitigasi di Lebak Selatan sejak 2015, sebelum
+   GMLS resmi berdiri pada 2020.
+   Mitigasi bencana tidak sesederhana mengajar dan mengedukasi masyarakat.
+   Masalahnya mencakup infrastruktur, ekonomi, edukasi, dan teknologi.
+
+P: Bagaimana bentuk kerja sama GMLS dengan UMN?
+J: Kerja sama resmi melalui LPPM dengan MoU ke UMN. Kolaborasi dipimpin
+   Fakultas Teknik dan Informatika (FTI) dan didukung sangat besar oleh
+   Fakultas Ilmu Komunikasi (FIKOM).
+
+P: Proyek apa saja yang sedang/akan diluncurkan bersama UMN?
+J: Payung kerja samanya "Humanity Project GMLS x UMN". Empat aplikasi
+   dijadwalkan diluncurkan pada Desember 2026:
+   1. SIGAP DESA - web sistem informasi geografis untuk pendataan penduduk
+      di daerah rawan bencana, disajikan sebagai infografis.
+   2. GMLS Logify - aplikasi mobile manajemen tempat pengungsian dan
+      logistik di daerah bencana.
+   3. Are You In Sys - aplikasi mobile (sudah ada) yang menyalurkan
+      informasi dari lembaga pemerintah ke masyarakat desa:
+      - peta GIS lokasi pengguna, wilayah rawan bencana, dan apakah
+        pengguna sedang berada di zona rawan;
+      - informasi cuaca dari API BMKG (termasuk radar cuaca) dan peta BNPB;
+      - notifikasi gempa bumi dan notifikasi dini tsunami;
+      - pelaporan kejadian oleh masyarakat.
+   4. GMLS Info Hub - website rujukan informasi resmi dan valid tentang GMLS.
+
+P: Prinsip apa yang GMLS pegang dalam kerja sama dengan kampus?
+J: Jangan melihat masyarakat hanya sebagai objek penelitian.
+
+
+B. SISTEM YANG BERJALAN SEKARANG
+--------------------------------
+
+P: Bencana apa yang menjadi perhatian utama GMLS?
+J: Semua jenis bencana menjadi perhatian, tidak terbatas pada gempa bumi
+   dan tsunami. Termasuk:
+   - banjir bagi masyarakat yang tinggal di dekat sungai;
+   - banjir bandang ke hilir dan tanah longsor akibat hujan lebat;
+   - kenaikan air laut yang berpotensi banjir rob.
+
+P: Dari mana GMLS mendapat informasi cuaca dan bencana?
+J: Dari lembaga pemerintah, terutama BMKG, yang disalurkan lewat aplikasi
+   Are You In Sys. Informasi radar BMKG hanya menunjukkan area yang
+   berpotensi hujan dan banjir, belum spesifik ke lokasi warga.
+
+P: Apakah GMLS punya penanggung jawab (PIC) untuk mengumumkan informasi
+   potensi bencana?
+J: Belum ada. Pengumuman bencana adalah ranah pemerintah, dan GMLS
+   mengikuti pemerintah. GMLS hanya memberi peringatan, bukan pernyataan
+   atau penetapan status bencana. Namun masyarakat tetap berhak
+   mendapatkan informasi sendiri.
+
+P: Bagaimana kejadian dan dampak bencana dicatat sekarang?
+J: GMLS sejauh ini tidak melakukan pendataan kejadian sendiri. Data dampak
+   bencana harus merujuk ke data resmi pemerintah. Data kejadian 5 tahun
+   ke belakang (korban dan warga terdampak) ada di lembaga resmi pemerintah,
+   tetapi menurut narasumber belum bisa diandalkan (lihat bagian C).
+   Kekosongan inilah yang menjadi dasar dibuatnya fitur pelaporan
+   masyarakat di Are You In Sys.
+
+
+C. MASALAH YANG DIRASAKAN
+-------------------------
+
+P: Bagaimana kualitas data bencana dari pemerintah?
+J: Narasumber (Abah Lala) sudah memeriksa data bencana BNPB dan menilai
+   datanya sangat tidak rapi/tidak konsisten ("serampangan").
+
+P: Bagaimana dengan situs informasi bencana yang sudah ada?
+J: Situs rujukan sudah banyak, terutama untuk gunung api, tetapi
+   tampilannya sulit dipahami orang awam. Masyarakat butuh tampilan yang
+   lebih sederhana dan mudah dipahami.
+
+
+D. MASUKAN UNTUK SISTEM ORBIT-U: THE MONITOR
+--------------------------------------------
+
+P: Apa tanggapan GMLS terhadap sistem yang diusulkan?
+J: 1. Fungsinya sejalan (beririsan) dengan Are You In Sys yang sudah
+      menampilkan informasi cuaca dan pelaporan bencana.
+   2. Akan lebih baik bila ada prediksi cuaca atau bencana ke depan.
+   3. Fitur laporan sangat berguna: untuk pelaporan, estimasi dampak, dan
+      sebagai data untuk deep learning.
+   4. Coba eksplor satelit Himawari (geostasioner): datanya diperbarui jauh
+      lebih cepat (tiap ~10 menit).
+   5. Sentinel juga dipakai BMKG saat terjadi bencana untuk membuat peta
+      lokasi dan dampak bencana.
+   6. Informasi paling berguna bila spesifik ke lokasi pengguna. Pengguna
+      umumnya hanya ingin tahu keamanan dirinya di lokasinya saat itu,
+      misalnya: ada awan hujan lebat di atas tempat tinggalnya, sehingga
+      berpotensi banjir bandang ke hilir atau longsor. Informasi seperti
+      ini sebaiknya dikirim sebagai notifikasi.
+   7. Sistem bukan pengarah langsung, melainkan "peringatan/rekomendasi".
+      Kalimat peringatan di website harus disusun dengan hati-hati.
+
+
+E. CATATAN UNTUK PENGEMBANGAN (tafsiran pencatat, bukan ucapan narasumber)
+-------------------------------------------------------------------------
+- Istilah di sistem harus "peringatan/rekomendasi", bukan "penetapan/status
+  bencana"; kalimat peringatan perlu ditinjau ulang agar tidak terkesan
+  memerintah.
+- Rencana impor ~100 kejadian dari GMLS perlu ditinjau: GMLS tidak punya
+  catatan sendiri; sumbernya data pemerintah yang dinilai tidak rapi.
+- Perlu kejelasan pembagian peran dengan Are You In Sys agar tidak
+  tumpang tindih; data laporan warga dari Are You In Sys berpotensi
+  menjadi sumber kejadian di masa depan.
+- Himawari, notifikasi berbasis lokasi pengguna, dan prediksi menjadi
+  kandidat pengembangan berikutnya.
+- Perhatian GMLS mencakup semua bencana, termasuk banjir, banjir bandang,
+  dan longsor, sehingga fokus hidrometeorologi sistem ini relevan. Gempa,
+  tsunami, dan banjir rob di luar cakupan sistem, dicatat sebagai batasan.
+- Tampilan untuk pengunjung/warga harus sederhana dan mudah dipahami orang
+  awam.
+
+Status pertanyaan instrumen yang belum ditanyakan (disaring 22 Okt 2026)
+-----------------------------------------------------------------------
+Dianggap TERJAWAB oleh jawaban lain:
+- Sumber data kejadian: GMLS tidak mencatat sendiri dan merujuk data
+  pemerintah (bagian B). Data diambil peneliti langsung dari sumber resmi
+  (BNPB/BPBD Lebak), jadi lembaganya tidak perlu ditanyakan.
+- Alur peringatan: informasi dari BMKG lewat Are You In Sys; GMLS hanya
+  memberi peringatan dan mengikuti pemerintah (bagian B).
+- Ambang hujan 50/100/150 mm: itu ambang BMKG, lembaga yang diikuti GMLS.
+- Ambang longsor: GMLS tidak menetapkan ambang sendiri; diisi dari
+  literatur/pemerintah, bukan dari GMLS.
+- Jenis bencana: GMLS memperhatikan semua bencana, termasuk banjir,
+  banjir bandang, longsor, dan rob (bagian B); gempa, tsunami, dan rob di
+  luar cakupan sistem, dicatat sebagai batasan.
+- Wilayah kerja: Lebak Selatan, berbasis Desa/Kec. Panggarangan (profil);
+  AOI sistem = 10 kecamatan Lebak Selatan (asumsi peneliti).
+
+TIDAK PERLU ditanyakan:
+- Legalitas GMLS: tidak diperlukan; GMLS bermitra resmi dengan UMN
+  (MoU melalui LPPM) dan objek studi sudah disetujui program studi.
+- Isian formulir kejadian, verifikasi kejadian, isi laporan rutin: GMLS
+  tidak mencatat kejadian dan tidak membuat laporan rutin sendiri.
+  Data resmi pemerintah dianggap terverifikasi oleh sumbernya.
+- Batas data untuk publik dan frekuensi pemantauan: keputusan rancangan,
+  tidak bergantung pada jawaban GMLS.
+
+MASIH DITANYAKAN (saat requirement/user review, +/- 5 menit):
+1. Pembagian 5 peran (Pengunjung, Relawan, Analis, Data Engineer,
+   Administrator): siapa di GMLS yang cocok di tiap peran?
+2. (konfirmasi peta) Apakah 10 kecamatan di peta AOI sudah sesuai wilayah
+   kerja GMLS?
+
+
+LAMPIRAN 1: CATATAN MENTAH PEWAWANCARA (asli, tidak diubah)
+-----------------------------------------------------------
+sejah berkecimpuing di 2015 tidak sesederhana mengajar dan mengedukasi masyarakat
+
+maslah nya bisa mencakup infrastruktur, ekonomi, edukasi, dan teknilogi
+
+bekerjasama melalui LPPM dan MoU ke UMN
+
+project kerja sama humanity project GMLS x UMN yang akan di luncurkan :
+
+web informasi geografis pendataan penduduk di daerah rawan, SIGAP DESA
+
+mobile app, GLMS logify, manajemen pengungsian dan logistik daerah bencana
+
+mobile app, are you insys, menyediakan infromasi dari berbagai lembaga pemerintah ke desa
+
+GLMS info hub, website rujukan informasi valid mengenai GLMS
+
+kolaborasi di pimpin oleh FTI di dukung sangat besar oleh FiKom
+
+jangan melihat masyarakat hanya sebagai objek penelitian
+
+ini inline dengan aplikasi are you insys untuk melihat prediksi cuaca, di sana sudah ada pelaporan bencana
+
+abah lala sudah cek ke BNPB, data bencana mereka sangat serampangan
+
+satelit himawari harus nya lebih cepet, gimana kalau pakai itu, nanti kita coba cari tau
+
+fokus ke gempa bumi dan tsunami, aliran sungai
+
+are you insys, dapat dari data BMKG, ada radar cuaca
+
+lokasi pengguna di saat itu bagaimana berdasarkan data yang di dapat, pengguna hanya ingin tau keamanan diri saja tidak perlu satu daerah nya
+
+GMLS hanya akan memberi peringatan bukan pernyataan ataupun penetapan bencana, GLMS mengikuti dari pemerintah saja
+
+untuk pencatatan nya bencana nya bagaimana ? data 5 tahun kebelakang ada, ada korban dan terdampak, sejauh ini tidak ada pendataan sendiri
+
+
+LAMPIRAN 2: CATATAN MENTAH REKAN PENELITI (asli, tidak diubah)
+--------------------------------------------------------------
+Diskusi dengan Pihak GMLS (Abah Lala / Pak Anis) 
+Jumat, 16 Oktober 2026
+=====================================================
+
+Sigap Desa -> Infografis, pendataan penduduk
+GMLS Logeva -> management tempat pengungsian, 
+Are You Insist -> data input dari masyarakat bisa melaporkan kejadian
+
+---
+Mobile App (sudah ada)--> GIS, peta lokasi user berada, wilayah rawan bencana, potensi risiko (apakah user sedang berada di zona rawan bencana). Potensi cuaca (dari BMKG). 
+*) Akan lebih baik bisa ditambahkan prediksi cuaca atau bencana ke depan.
+*) Fitur laporan sangat berguna --> untuk pelaporan, estimasi, dan deep learning berbasis data.
+*) Kenapa tidak coba akses satelit Himawari (statis) -> update data lebih cepat --> coba dieksplor.
+*) Sentinel juga dipakai BMKG, kalau terjadi bencana untuk membuat peta lokasi bencana, dampak, dsb.
+
+
+Are You Insists? --> pakai API BMKG dan peta BNPM.
+- Informasi cuaca
+- Notifikasi jika terjadi gempa bumi
+- Notifikasi dini tsunami
+
+Bencana yang menjadi concert utama?
+- Semua bencana menjadi concern, tidak terbatas di gempa dan tsunami.
+- Masyarakat yang tinggal di dekat sungai, berpotensi banjir.
+- Info dari BMKG menggunakan radar, hanya potensi area hujan dan banjir.
+Yang lebih dibutuhkan masyarakat, informasi ini lebih bermanfaat misalnya ada awan di atas mereka tinggal, berpotensi hujan lebat, bisa banjir bandang ke hilir atau tanah longsor, informasi ini akan lebih bermanfaat disampaikan kepada user dan menjadi notifitkasi.
+- Kenaikan air laut, bisa berpotensi banjir rob, dsb.
+
+Website referensi banyak, terutama untuk vulkanik gunung, tapi interfacenya sulit dipahami orang awam.
+Masyarakat perlu interface yang lebih sederhana, mudah dipahami.
+
+Apakah di GMLS sudah ada penanggung jawab/PIC untuk menginfokan / pemgumuman soal bencana.
+- Saat ini belum ada untuk informasi potensi bencana. 
+- Ini ranah pemerintah.
+- Sebagai masyarakat tetap berhak untuk mendapatkan informasi sendiri.
+- Sehingga sistem yang dibuat bukan sebagai pengarah secara langsung, tetapi sebagai "peringatan/rekomendasi" dan perlu berhati - hati dalam menyusun kalimat peringatan di dalam website
+
+Untuk data dampak bencana, harus merujuk ke data resmi dari pemerintah. Sayangnya, saat ini belum ada.
+Ini menjadi dasar untuk membangun app Are you Insist, sehingga masyarakat bisa melapor lewat app tersebut.
+
+
+Dokumentasi 4 aplikasi yang akan diluncurkan
+- Trip 2 Humanity Project
+- Melissa Ashley 
+- Bulan Desember launching

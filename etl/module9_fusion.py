@@ -1591,7 +1591,7 @@ def create_fusion_stack(
                 "dataset_source_config. Fusion in this pipeline is anchored to the grid "
                 "and acquisition date of the S1 scene; without S1 there is no "
                 "reference grid or date to pair with "
-                "(DOCS/PIPELINE.md)."
+                "(DOCS/sistem/PIPELINE.md)."
             )
 
         return [

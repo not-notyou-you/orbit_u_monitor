@@ -1,0 +1,13 @@
+1.	Latar belakang berdasarkan gaps analisis Literatur Review terkait ERP
+2.	Fokus pengembangan model dengan tunjukan kontribusi dari perbandingan penelitian terdahulu bukan merk ERP Anaplan, tapi produk ERP
+3.	Tabel 2.1 Pemetaan Penelitian Terdahulu => KOLOM ADA 2: CHALLENGE, dengan fokus gap analisis sebagai pernyataan pertanyaan wawancara
+4.	Rumusan masalah: hasil temuan SLR berupa gaps analisis saintifik, misalnya: faktor kritis apa
+5.	Wawancara (Requirement Gathering) => OLAH DATA SOFTWARE APA? misalnya NVivo
+6.	Karakteristik pihak wawancara dari pihak external level manajerial
+7.	Model IS yang dipilih misalnya: TOE model?
+8.	Lis pertanyaan wawancara harus berdasarkan pemetaan SLR dari dimensi dan indikator
+9.	Metode penelitian: bandingkan metode agile terpilih dengan no agile
+10.	Solusi rumusan masalah ditulis narasi pada bagian akhir sebelum kesimpulan
+11.	Bagian kesimpulan dibuat lebih ringkas menjadi rumusan masalah
+12.	Pustaka 5 tahun terakhir dan ada DOIdengan 2 artikel karya UMN, 
+13.	SARAN: Penelitian lanjutan yang belum dibahas

@@ -211,7 +211,7 @@ _S1_SUFFIX_BY_LEVEL: dict[str, str] = {"PROCESSED": "_lee", "RAW": "_crop"}
 
 def tier_for_level(processing_level: str | None) -> str:
     """Tier on-disk yang dirender untuk level ini: PROCESSED -> gold,
-    RAW -> bronze (DOCS/PIPELINE.md, "Preview Stage")."""
+    RAW -> bronze (DOCS/sistem/PIPELINE.md, "Preview Stage")."""
     return _TIER_BY_LEVEL[fm.normalize_preview_level(processing_level)]
 
 
